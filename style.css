@@ -1,0 +1,186 @@
+*{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+
+body{
+  font-family: "inter", sans-serif;
+  color: #a72727;
+}
+
+.page{
+  display:flex;
+  min-height: 100vh;
+}
+
+.hero{
+  flex: 1 1 45%;
+  position: relative;
+  background-image:linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.35)),
+    url("images/plant.jpg");
+  background-size: cover;
+  background-position: center;
+  display:flex;
+  align-items: centre;
+  justify-content: center;
+
+  
+
+}
+
+
+.logo-badge{
+  display: flex;
+  align-items: centre;
+  gap: 0.75rem;
+  padding: 1.25 rem 2.5rem;
+  background-color: rgba(0, 0, 0, 0.45);
+  border-radius: 6px;
+
+}
+.odin-logo{
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+
+  
+}
+.logo-text {
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  font-size: 2.25rem;
+  letter-spacing: 0.15em;
+  color: #f5f5f0;
+}
+
+.form-side{
+  flex: 1 1 55%;
+  display: flex;
+  align-items: centre;
+  justify-content: centre;
+  background-color: #6712c8;
+  padding: 2rem;
+
+
+
+
+}
+.form-wrapper{
+  width: 100%;
+  max-width: 420px;
+
+}
+
+.from-wrapper h1{
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.subtitle{
+  color:bisque;
+  font-size:0.95rem;
+  margin-bottom: 2rem;
+  line-height: 1.5 ;
+
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+
+}
+.name-row{
+  display: flex;
+  gap: 1rem;
+
+}
+.field{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+
+}
+
+label{
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+input{
+  padding: 0.7rem 0.85rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.15s ease, box shadow 0.15s ease;
+
+}
+
+input::placeholder{
+  color:#b0b5bd;
+
+}
+
+input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+input[type="password"]:user-invalid{
+  border-color: #dc2626;
+
+}
+
+input[type="password"]:user-invalid:focus{
+  box-shadow:  0 0 0 3px rgba(220, 38, 38, 0.15);
+}
+
+.password-hint{
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-top: -0.5rem;
+  line-height: 1.4;
+}
+
+.submit-btn{
+  margin-top: 0.5rem;
+  padding: 0.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  color:#ffffff;
+  background-color: #596d48;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+
+}
+
+.submit-btn:hover{
+  background-color: #4b5d3c;
+}
+
+.login-link{
+  text-align: center;
+  font-size: 0.9rem;
+  color:  #6b7280;
+  margin-top: 0.5rem;
+}
+
+.login-link a{
+  color: #596d48;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-link a:hover{
+  text-decoration: underline;
+}
+
